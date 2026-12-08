@@ -1,0 +1,449 @@
+{
+  "team_repository": "https://github.com/azzamshaaza-arch/Cloud-Bus-Tracker",
+  "source_branch": "shehab",
+  "source_commit": "6c4cf3d1f0c526eca8b06b427df3e63ffe5ed90e",
+  "source_commit_subject": "Auth",
+  "copy_date": "2026-12-08",
+  "files": [
+    {
+      "source_path": "backend/.env.example",
+      "destination_path": "backend/.env.example",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "1e703dc2880fc9ec28f193aa65c4ebdc969fa80573161eb9226a79a39ad35f5e"
+    },
+    {
+      "source_path": "backend/app.js",
+      "destination_path": "backend/app.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "e030842524f5a4c75421554674c9d1141cca9f949d39816c6a14017d18cfc228"
+    },
+    {
+      "source_path": "backend/controllers/auth.js",
+      "destination_path": "backend/controllers/auth.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "718122040b7a559df4671f1a38df4bc569c4d05eed0d696b8aad42a24f3bedd5"
+    },
+    {
+      "source_path": "backend/controllers/routes.js",
+      "destination_path": "backend/controllers/routes.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "a40552e9c5ad57c5aa396537a1decf015af3a9150b08c42e8fad11b016d82b96"
+    },
+    {
+      "source_path": "backend/controllers/stops.js",
+      "destination_path": "backend/controllers/stops.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "baa4d85d632223925642ed9621920be6e5ee9481c62c1390145b4b185ae20089"
+    },
+    {
+      "source_path": "backend/db.js",
+      "destination_path": "backend/db.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "466a18d430ea5cd38f8719a83db236d14d9d3b4e773b9e5c494be587c2f0d269"
+    },
+    {
+      "source_path": "backend/events/health.json",
+      "destination_path": "backend/events/health.json",
+      "category": "supporting team file",
+      "sha256": "2836e2fa0e8ba1e4fc0cd163bb03676c77323552e015a0c93595f744f1a379f1"
+    },
+    {
+      "source_path": "backend/lambda.js",
+      "destination_path": "backend/lambda.js",
+      "category": "supporting team file",
+      "sha256": "38bb3419bc4e7796fa526e7abe50fe69f0d8b259e84599b02eb58f5d39db140a"
+    },
+    {
+      "source_path": "backend/middleware/audit.js",
+      "destination_path": "backend/middleware/audit.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "b2898c309f0c8f2834d6497505f530a0020958ddfc08ed86d5daf26c7f9cf075"
+    },
+    {
+      "source_path": "backend/middleware/auth.js",
+      "destination_path": "backend/middleware/auth.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "20099792f27814aa30e34d5807266ec709682cc59cb7de5009a70e7bad672d75"
+    },
+    {
+      "source_path": "backend/middleware/errors.js",
+      "destination_path": "backend/middleware/errors.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "813208b56f8706f29555d3dcc15308c5f0da345f70a670a4e544b76379f03138"
+    },
+    {
+      "source_path": "backend/middleware/logger.js",
+      "destination_path": "backend/middleware/logger.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "da337d9bb9442788f487436dfc770ed442952abd3d3dfd94b941e47dc746d1ec"
+    },
+    {
+      "source_path": "backend/middleware/loginLimiter.js",
+      "destination_path": "backend/middleware/loginLimiter.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "dd6cf07a45830085567e0769daedbd89f930995c3b9f1c14468353db8bdf835e"
+    },
+    {
+      "source_path": "backend/middleware/validate.js",
+      "destination_path": "backend/middleware/validate.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "23fdd35e67341cf427dc67e28a199560cadafe6c3853f290ba0d9281674093a4"
+    },
+    {
+      "source_path": "backend/package-lock.json",
+      "destination_path": "backend/package-lock.json",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "00a4a27a4af7a7a67ba6bed7cefba5914d0cabc9c9d97f39aad3dd0d99710604"
+    },
+    {
+      "source_path": "backend/package.json",
+      "destination_path": "backend/package.json",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "ef7e16a66fc82e62b735c4db21c4578acfada14ba7b53d6f7a62f49c084e33ed"
+    },
+    {
+      "source_path": "backend/requests.http",
+      "destination_path": "backend/requests.http",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "49c1743402535797fa6d827668bcec8154151e8dec18018a980037fee3e7e9fa"
+    },
+    {
+      "source_path": "backend/routes/auth.js",
+      "destination_path": "backend/routes/auth.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "3e438ee14d1d5f3e974990bca7e3599c21f4b5f4f28b8ebb9ed7c232c755402c"
+    },
+    {
+      "source_path": "backend/routes/routes.js",
+      "destination_path": "backend/routes/routes.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "d2845da39add1e6a55d7c6b0c54bfc11ecf88ca72e646ba5bd8fec622b8a1824"
+    },
+    {
+      "source_path": "backend/routes/stops.js",
+      "destination_path": "backend/routes/stops.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "1fc12bf147e4fe41580edbc4e794696555b1d0ee79ce03b970c6bc11e23a2c05"
+    },
+    {
+      "source_path": "backend/scripts/package.js",
+      "destination_path": "backend/scripts/package.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "c36b0b3ebb7d1465cc1d36b1b0d4a42200ce0328347d7e2d3fcbc6b40e0a7323"
+    },
+    {
+      "source_path": "backend/scripts/seed-admin.js",
+      "destination_path": "backend/scripts/seed-admin.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "8b88fd62d598c132a7b1d32e09fab05733f9133aa3cd095f84d147cee90f552d"
+    },
+    {
+      "source_path": "backend/scripts/setup-shehab.js",
+      "destination_path": "backend/scripts/setup-shehab.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "3b5b6ff7b882482905760dc89d66bcc2abb6a667af14f4171afb7ee6b3d88aab"
+    },
+    {
+      "source_path": "backend/server.js",
+      "destination_path": "backend/server.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "dc35713f283a2144e09092b41148bb371820bd5465e71ecb2585c161d4f994c7"
+    },
+    {
+      "source_path": "backend/services/auth.js",
+      "destination_path": "backend/services/auth.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "754d7eb3145622181bc96effd1675c7f84be86b1b3a2c975ee015e26190267bd"
+    },
+    {
+      "source_path": "backend/services/routes.js",
+      "destination_path": "backend/services/routes.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "c67429ae1e2a8ade3b6e780b271c14a741112bfdafa716f13a9f6e94b6319d80"
+    },
+    {
+      "source_path": "backend/services/stops.js",
+      "destination_path": "backend/services/stops.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "2faa4efacaf8e3a1d4877c82df0af16e80b39e9563b4dc3175e14e9c2878a2c5"
+    },
+    {
+      "source_path": "backend/services/store.js",
+      "destination_path": "backend/services/store.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "1da52d66baa000f7078cea9ed9b98cdc241b0696e6b314041bd57d4f7e842dee"
+    },
+    {
+      "source_path": "backend/test/api.test.js",
+      "destination_path": "backend/test/api.test.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "1fa2d6cec8107d6f4fd9be2bd1baa77c4760388299733fb97c8d3b83635bf7c2"
+    },
+    {
+      "source_path": "backend/test/frontend.test.js",
+      "destination_path": "backend/test/frontend.test.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "28262d4aa55c5fdb026f05069dbc42e60bb8598a8f11a8a5679eda6f6e882b95"
+    },
+    {
+      "source_path": "docs/api-contract.md",
+      "destination_path": "docs/api-contract.md",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "aa6bac9259785863b28b851b32e847b84c765605120a4650318730a78eb017d2"
+    },
+    {
+      "source_path": "docs/api-test-plan.md",
+      "destination_path": "docs/api-test-plan.md",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "f956a61e5f970ce8bdb1dfd7738f84f9e21764d6068a8aaf689977cb45c35b6c"
+    },
+    {
+      "source_path": "docs/interfaces.md",
+      "destination_path": "docs/interfaces.md",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "4fdc84c01b54fe78ad420b07b18efb2058e49a3b5b4d2909e22e6489299bb903"
+    },
+    {
+      "source_path": "docs/security-tests.md",
+      "destination_path": "docs/security-tests.md",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "da8765fffa881c56d0c90474996c4e958d0ec360017ab8acbd90e4a488a49c35"
+    },
+    {
+      "source_path": "docs/shehab-contribution.md",
+      "destination_path": "docs/shehab-contribution.md",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "eae282cf1b8ca260b1cd2869d6e6a9442036877321a148196c8c856e6d5c5c31"
+    },
+    {
+      "source_path": "evidence/shehab-tests.txt",
+      "destination_path": "evidence/shehab-tests.txt",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "a5ba4fa64d61cc99f10ea877390acb67ad03e7e2b628aa9e44c46107736b6cb9"
+    },
+    {
+      "source_path": "frontend/admin.html",
+      "destination_path": "frontend/admin.html",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "4915743522740bcd73ca5aa77933943b6948b3af474239613767f2efc0c26b68"
+    },
+    {
+      "source_path": "frontend/config.js",
+      "destination_path": "frontend/config.js",
+      "category": "supporting team file",
+      "sha256": "e413c0a6524ab188a5c442f64196995d40f1e1fcb834a35fddded51e64e86b72"
+    },
+    {
+      "source_path": "frontend/css/style.css",
+      "destination_path": "frontend/css/style.css",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "2de28bc9f15f48a249d0f06d73a56d67b8e50f7546069339dbab90aa269ddcc0"
+    },
+    {
+      "source_path": "frontend/index.html",
+      "destination_path": "frontend/index.html",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "fb3acea9ebebcef63dba1b9603352c93c66c1ecfb84a003689dd5fa7ec2e08a7"
+    },
+    {
+      "source_path": "frontend/js/admin.js",
+      "destination_path": "frontend/js/admin.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "c6429d1ea0242dd7e7716f0c58704339e33de8f6a4f9a473d7b06c40e4fb46ce"
+    },
+    {
+      "source_path": "frontend/js/api.js",
+      "destination_path": "frontend/js/api.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "b06f130b2c84a6a665e3bd448516aec8c3b9a35b15e7f8f2a55525e7e021d624"
+    },
+    {
+      "source_path": "frontend/js/auth.js",
+      "destination_path": "frontend/js/auth.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "245740784f11b7e4aba7002d83f2166a03cdc157f157dc945f0671f5cc2a57b8"
+    },
+    {
+      "source_path": "frontend/js/config.js",
+      "destination_path": "frontend/js/config.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "f6f83283a0475d8ad6d455be159fe84f9eda57c64b1031eb0d6874afc0a0f326"
+    },
+    {
+      "source_path": "frontend/js/nav.js",
+      "destination_path": "frontend/js/nav.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "d9538aa8ee36dcbc4c1b123406c7c2f6e3d7e12ed589090b1a848fe1af9a13e1"
+    },
+    {
+      "source_path": "frontend/js/route.js",
+      "destination_path": "frontend/js/route.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "cb46d5ea790653cfc3d0c87a2c0c464265dda866be83990b950c7f1d1cd7b6a5"
+    },
+    {
+      "source_path": "frontend/js/routes.js",
+      "destination_path": "frontend/js/routes.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "3edbd570de7029c8d380fc8ff5c22ae5d8a2c1f290702f7391f668ad09c5f0dc"
+    },
+    {
+      "source_path": "frontend/js/stops-map.js",
+      "destination_path": "frontend/js/stops-map.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "66c9c281d4b72318bbb366b08b41c788599b09634ae57245510d4bada0a2b2b8"
+    },
+    {
+      "source_path": "frontend/login.html",
+      "destination_path": "frontend/login.html",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "b56abf52d54d8c7b9ec9eeb1138470bf67e92562f24fffa2c4bddc40df3d7967"
+    },
+    {
+      "source_path": "frontend/register.html",
+      "destination_path": "frontend/register.html",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "ffb3aea09b0c7c836fb846d503657af0613172e8cf2780b8cf7239d641e8eaa9"
+    },
+    {
+      "source_path": "frontend/route.html",
+      "destination_path": "frontend/route.html",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "e086627b35667d03740face84e1b8dc26d565b5885ad858e46e61657b95fe187"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/LICENSE",
+      "destination_path": "frontend/vendor/leaflet/LICENSE",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "53e8dc25862014e4324741ca18fbe3611e11d42ef69f59f86ea8c5389647d4cb"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/images/layers-2x.png",
+      "destination_path": "frontend/vendor/leaflet/images/layers-2x.png",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/images/layers.png",
+      "destination_path": "frontend/vendor/leaflet/images/layers.png",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "1dbbe9d028e292f36fcba8f8b3a28d5e8932754fc2215b9ac69e4cdecf5107c6"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/images/marker-icon-2x.png",
+      "destination_path": "frontend/vendor/leaflet/images/marker-icon-2x.png",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "00179c4c1ee830d3a108412ae0d294f55776cfeb085c60129a39aa6fc4ae2528"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/images/marker-icon.png",
+      "destination_path": "frontend/vendor/leaflet/images/marker-icon.png",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/images/marker-shadow.png",
+      "destination_path": "frontend/vendor/leaflet/images/marker-shadow.png",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/leaflet.css",
+      "destination_path": "frontend/vendor/leaflet/leaflet.css",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6"
+    },
+    {
+      "source_path": "frontend/vendor/leaflet/leaflet.js",
+      "destination_path": "frontend/vendor/leaflet/leaflet.js",
+      "category": "third-party Leaflet asset (license retained)",
+      "sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+    },
+    {
+      "source_path": "infra/04-iam.sh",
+      "destination_path": "infra/04-iam.sh",
+      "category": "supporting team file",
+      "sha256": "d399fcff67c85ae33d425d764dd69ab159be9b776cd5e49020ac714baab16ca7"
+    },
+    {
+      "source_path": "infra/apigw-routes.txt",
+      "destination_path": "infra/apigw-routes.txt",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "1c219692bf2487e7d2f387d6a0e6c3efa6b8fb462c6347637c2dee8a2f69ada0"
+    },
+    {
+      "source_path": "infra/floci/docker-compose.yml",
+      "destination_path": "infra/floci/docker-compose.yml",
+      "category": "supporting team file",
+      "sha256": "c581e92ddce63f5208971c4281a153f15a75d413729a5795693085729fc2f8f6"
+    },
+    {
+      "source_path": "infra/iam/cbt-api-policy.json",
+      "destination_path": "infra/iam/cbt-api-policy.json",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "24ae48ad1cf802b91cbc10cc7522bf5b6912b13da11b48e55663644cc4866a01"
+    },
+    {
+      "source_path": "infra/iam/trust-policy.json",
+      "destination_path": "infra/iam/trust-policy.json",
+      "category": "supporting team file",
+      "sha256": "230dbd2b1df28095cb2a6e5368aeef0a7c8d78ce62d52be4c7681b45c23f5957"
+    },
+    {
+      "source_path": "infra/s3-policy.json",
+      "destination_path": "infra/s3-policy.json",
+      "category": "supporting team file",
+      "sha256": "fe634f7406e7401118bbf67b668e14483053db7a03cfe570a17a9a9190b43d12"
+    },
+    {
+      "source_path": "infra/setup-floci.ps1",
+      "destination_path": "infra/setup-floci.ps1",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "1e73516088de0e9edc34d5dc723e7040d25e67ec6f5696cb2f33efb5662af7ea"
+    },
+    {
+      "source_path": "infra/vars.ps1",
+      "destination_path": "infra/vars.ps1",
+      "category": "supporting team file",
+      "sha256": "0b97fcc7fa9d7c8fe64cb77aebbf7ec6a8ab1f92a990e302f0a0c93eeac836c6"
+    },
+    {
+      "source_path": "infra/vars.sh",
+      "destination_path": "infra/vars.sh",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "ee023438c696db2e60235b49cb39a5d2746caa080d378c3f0c46f3cc004ccf8a"
+    },
+    {
+      "source_path": "tests/postman_collection.json",
+      "destination_path": "tests/postman_collection.json",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "d346f46f11a9aa201f193bb05b8f34d55b757b7ef9ab7bf154bcd92769572272"
+    },
+    {
+      "source_path": "tests/secret-review.py",
+      "destination_path": "tests/secret-review.py",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "5c16cb6eebb83067699f144cdafca449669950c342ce8c51261764efef5a400d"
+    },
+    {
+      "source_path": "tests/security-tests.js",
+      "destination_path": "tests/security-tests.js",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "6fceeca597a87ff2b23ae0ae129deb37706f6cb8df1d8248a60864e35198fc31"
+    },
+    {
+      "source_path": "tests/security-tests.sh",
+      "destination_path": "tests/security-tests.sh",
+      "category": "file added or modified in Shehab commit",
+      "sha256": "cc694ae302d21f26ec60ba5020b1f1f48a4dbe9035a0b81f5b69326f68d01e14"
+    }
+  ],
+  "personal_repo_edits": [
+    "README.md: personal project overview",
+    ".gitignore: original destination rules plus source rules",
+    "docs/team-setup.md: source README with snapshot note and adjusted relative links",
+    "docs/shehab-contribution.md: actual commit and repository provenance",
+    "evidence/personal-copy-tests.txt: fresh 26-test source verification",
+    "provenance.json: copy inventory"
+  ]
+}
